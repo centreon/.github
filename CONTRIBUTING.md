@@ -84,6 +84,10 @@ If the pull request matches the expected requirements, it will be added to a ref
 If everything is clear, the pull request will be integrated to the development workflow and will be merged if it successfully passes our Continuous Integration's acceptance tests.
 Afterwards, our Quality Assurance team will test it again to avoid any regressions before the pull request is released.
 
+The Continuous Integration does not run automatically on a pull request from outside Centreon: a Centreon team member
+triggers it, which adds the `in-backlog` label and creates a ticket for our teams. Take the feedback of the review bots
+(Copilot, CodeRabbit) into account.
+
 If the development team needs more details, they will contact you about the pull request. Please stay tuned.
 
 > **Warning**: Any pull request that does not respect the requirements will ultimately be rejected ! In addition,
@@ -154,13 +158,8 @@ Centreon software is made of several languages. For each language a specific cod
 > **Notice**: For some languages, a bot may ask you to rework the formatting of your code. Until you make the
  modifications, we won't be able to add your work to the refinement loop.
 
-Since the 18.10 version of Centreon REACT has been introduced and Centreon follows the [airbnb](https://github.com/airbnb/javascript/tree/master/react) react coding style.
-
-For other languages, coding style rules are defined in Centreon GitHub repository
-* [PHP](https://github.com/centreon/centreon/tree/master/centreon/doc/coding-style/php)
-* [CSS](https://github.com/centreon/centreon/tree/master/centreon/doc/coding-style/css)
-* [HTML](https://github.com/centreon/centreon/tree/master/centreon/doc/coding-style/html)
-* [JavaScript](https://github.com/centreon/centreon/tree/master/centreon/doc/coding-style/js)
+For Centreon Web, read [AGENTS.md](https://github.com/centreon/centreon/blob/develop/centreon/AGENTS.md) and [ARCHITECTURE.md](https://github.com/centreon/centreon/blob/develop/centreon/ARCHITECTURE.md).
+The `README.md` of a folder gives the commands to run, build or test its code.
 
 #### Documentation
 
