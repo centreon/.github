@@ -159,6 +159,7 @@ Centreon software is made of several languages. For each language a specific cod
  modifications, we won't be able to add your work to the refinement loop.
 
 For Centreon Web, read [AGENTS.md](https://github.com/centreon/centreon/blob/develop/centreon/AGENTS.md) and [ARCHITECTURE.md](https://github.com/centreon/centreon/blob/develop/centreon/ARCHITECTURE.md).
+The `README.md` of a folder gives the commands to run, build or test its code.
 
 #### Documentation
 
